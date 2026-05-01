@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <g id="layer1">
+    <rect x="10" y="10" width="80" height="60" fill="#ff0000" stroke="#000000"/>
+    <circle cx="150" cy="50" r="30" fill="#0000ff"/>
+    <path d="M 10 150 C 50 100 150 100 190 150 Z" fill="#00ff00" stroke="none"/>
+    <ellipse cx="100" cy="170" rx="40" ry="20" fill="rgb(255,165,0)"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "vector-analyzer"
+version = "0.1.0"
+description = "Analyze vector drawings (SVG) for geometric, color, and structural properties"
+requires-python = ">=3.11"
+dependencies = [
+    "lxml>=5.0",
+    "svgpathtools>=1.6",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "shapely>=2.0",
+    "click>=8.1",
+]
+
+[project.scripts]
+vector-analyzer = "vector_analyzer.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=vector_analyzer --cov-report=term-missing"
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
